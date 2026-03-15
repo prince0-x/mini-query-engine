@@ -1,0 +1,9 @@
+/home/circut/mini-query-engine/build/CMakeFiles/edit_cache.dir
+/home/circut/mini-query-engine/build/CMakeFiles/rebuild_cache.dir
+/home/circut/mini-query-engine/build/src/CMakeFiles/storage_lib.dir
+/home/circut/mini-query-engine/build/src/CMakeFiles/edit_cache.dir
+/home/circut/mini-query-engine/build/src/CMakeFiles/rebuild_cache.dir
+/home/circut/mini-query-engine/build/tests/CMakeFiles/test_disk_manager.dir
+/home/circut/mini-query-engine/build/tests/CMakeFiles/test_page.dir
+/home/circut/mini-query-engine/build/tests/CMakeFiles/edit_cache.dir
+/home/circut/mini-query-engine/build/tests/CMakeFiles/rebuild_cache.dir

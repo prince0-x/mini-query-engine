@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -O0 -Wall -Wextra -fsanitize=address,undefined -Wl,--dependency-file=CMakeFiles/test_disk_manager.dir/link.d CMakeFiles/test_disk_manager.dir/test_disk_manager.cpp.o -o test_disk_manager  ../src/libstorage_lib.a
