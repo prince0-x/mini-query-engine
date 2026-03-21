@@ -10,7 +10,7 @@ namespace mqe {
 static constexpr uint32_t PAGE_SIZE = 4096;//4kb each
 
 // Page ID type
-using page_id_t = int32_t;
+using page_id_t = int32_t; // system dependent
 static constexpr page_id_t INVALID_PAGE_ID = -1;//if not exist not positive integer including 0
 
 /**

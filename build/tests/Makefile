@@ -144,6 +144,58 @@ test_page/fast:
 	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_page.dir/build.make tests/CMakeFiles/test_page.dir/build
 .PHONY : test_page/fast
 
+# Convenience name for target.
+tests/CMakeFiles/test_buffer_pool_manager.dir/rule:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_buffer_pool_manager.dir/rule
+.PHONY : tests/CMakeFiles/test_buffer_pool_manager.dir/rule
+
+# Convenience name for target.
+test_buffer_pool_manager: tests/CMakeFiles/test_buffer_pool_manager.dir/rule
+.PHONY : test_buffer_pool_manager
+
+# fast build rule for target.
+test_buffer_pool_manager/fast:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_buffer_pool_manager.dir/build.make tests/CMakeFiles/test_buffer_pool_manager.dir/build
+.PHONY : test_buffer_pool_manager/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_heap_file.dir/rule:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_heap_file.dir/rule
+.PHONY : tests/CMakeFiles/test_heap_file.dir/rule
+
+# Convenience name for target.
+test_heap_file: tests/CMakeFiles/test_heap_file.dir/rule
+.PHONY : test_heap_file
+
+# fast build rule for target.
+test_heap_file/fast:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_heap_file.dir/build.make tests/CMakeFiles/test_heap_file.dir/build
+.PHONY : test_heap_file/fast
+
+test_buffer_pool_manager.o: test_buffer_pool_manager.cpp.o
+.PHONY : test_buffer_pool_manager.o
+
+# target to build an object file
+test_buffer_pool_manager.cpp.o:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_buffer_pool_manager.dir/build.make tests/CMakeFiles/test_buffer_pool_manager.dir/test_buffer_pool_manager.cpp.o
+.PHONY : test_buffer_pool_manager.cpp.o
+
+test_buffer_pool_manager.i: test_buffer_pool_manager.cpp.i
+.PHONY : test_buffer_pool_manager.i
+
+# target to preprocess a source file
+test_buffer_pool_manager.cpp.i:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_buffer_pool_manager.dir/build.make tests/CMakeFiles/test_buffer_pool_manager.dir/test_buffer_pool_manager.cpp.i
+.PHONY : test_buffer_pool_manager.cpp.i
+
+test_buffer_pool_manager.s: test_buffer_pool_manager.cpp.s
+.PHONY : test_buffer_pool_manager.s
+
+# target to generate assembly for a file
+test_buffer_pool_manager.cpp.s:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_buffer_pool_manager.dir/build.make tests/CMakeFiles/test_buffer_pool_manager.dir/test_buffer_pool_manager.cpp.s
+.PHONY : test_buffer_pool_manager.cpp.s
+
 test_disk_manager.o: test_disk_manager.cpp.o
 .PHONY : test_disk_manager.o
 
@@ -167,6 +219,30 @@ test_disk_manager.s: test_disk_manager.cpp.s
 test_disk_manager.cpp.s:
 	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_disk_manager.dir/build.make tests/CMakeFiles/test_disk_manager.dir/test_disk_manager.cpp.s
 .PHONY : test_disk_manager.cpp.s
+
+test_heap_file.o: test_heap_file.cpp.o
+.PHONY : test_heap_file.o
+
+# target to build an object file
+test_heap_file.cpp.o:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_heap_file.dir/build.make tests/CMakeFiles/test_heap_file.dir/test_heap_file.cpp.o
+.PHONY : test_heap_file.cpp.o
+
+test_heap_file.i: test_heap_file.cpp.i
+.PHONY : test_heap_file.i
+
+# target to preprocess a source file
+test_heap_file.cpp.i:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_heap_file.dir/build.make tests/CMakeFiles/test_heap_file.dir/test_heap_file.cpp.i
+.PHONY : test_heap_file.cpp.i
+
+test_heap_file.s: test_heap_file.cpp.s
+.PHONY : test_heap_file.s
+
+# target to generate assembly for a file
+test_heap_file.cpp.s:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_heap_file.dir/build.make tests/CMakeFiles/test_heap_file.dir/test_heap_file.cpp.s
+.PHONY : test_heap_file.cpp.s
 
 test_page.o: test_page.cpp.o
 .PHONY : test_page.o
@@ -200,11 +276,19 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... test_buffer_pool_manager"
 	@echo "... test_disk_manager"
+	@echo "... test_heap_file"
 	@echo "... test_page"
+	@echo "... test_buffer_pool_manager.o"
+	@echo "... test_buffer_pool_manager.i"
+	@echo "... test_buffer_pool_manager.s"
 	@echo "... test_disk_manager.o"
 	@echo "... test_disk_manager.i"
 	@echo "... test_disk_manager.s"
+	@echo "... test_heap_file.o"
+	@echo "... test_heap_file.i"
+	@echo "... test_heap_file.s"
 	@echo "... test_page.o"
 	@echo "... test_page.i"
 	@echo "... test_page.s"

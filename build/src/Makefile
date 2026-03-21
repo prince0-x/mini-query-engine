@@ -130,6 +130,30 @@ storage_lib/fast:
 	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/storage_lib.dir/build.make src/CMakeFiles/storage_lib.dir/build
 .PHONY : storage_lib/fast
 
+storage/buffer_pool_manager.o: storage/buffer_pool_manager.cpp.o
+.PHONY : storage/buffer_pool_manager.o
+
+# target to build an object file
+storage/buffer_pool_manager.cpp.o:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/storage_lib.dir/build.make src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o
+.PHONY : storage/buffer_pool_manager.cpp.o
+
+storage/buffer_pool_manager.i: storage/buffer_pool_manager.cpp.i
+.PHONY : storage/buffer_pool_manager.i
+
+# target to preprocess a source file
+storage/buffer_pool_manager.cpp.i:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/storage_lib.dir/build.make src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.i
+.PHONY : storage/buffer_pool_manager.cpp.i
+
+storage/buffer_pool_manager.s: storage/buffer_pool_manager.cpp.s
+.PHONY : storage/buffer_pool_manager.s
+
+# target to generate assembly for a file
+storage/buffer_pool_manager.cpp.s:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/storage_lib.dir/build.make src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.s
+.PHONY : storage/buffer_pool_manager.cpp.s
+
 storage/disk_manager.o: storage/disk_manager.cpp.o
 .PHONY : storage/disk_manager.o
 
@@ -153,6 +177,54 @@ storage/disk_manager.s: storage/disk_manager.cpp.s
 storage/disk_manager.cpp.s:
 	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/storage_lib.dir/build.make src/CMakeFiles/storage_lib.dir/storage/disk_manager.cpp.s
 .PHONY : storage/disk_manager.cpp.s
+
+storage/heap_file.o: storage/heap_file.cpp.o
+.PHONY : storage/heap_file.o
+
+# target to build an object file
+storage/heap_file.cpp.o:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/storage_lib.dir/build.make src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o
+.PHONY : storage/heap_file.cpp.o
+
+storage/heap_file.i: storage/heap_file.cpp.i
+.PHONY : storage/heap_file.i
+
+# target to preprocess a source file
+storage/heap_file.cpp.i:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/storage_lib.dir/build.make src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.i
+.PHONY : storage/heap_file.cpp.i
+
+storage/heap_file.s: storage/heap_file.cpp.s
+.PHONY : storage/heap_file.s
+
+# target to generate assembly for a file
+storage/heap_file.cpp.s:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/storage_lib.dir/build.make src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.s
+.PHONY : storage/heap_file.cpp.s
+
+storage/lru_k_replacer.o: storage/lru_k_replacer.cpp.o
+.PHONY : storage/lru_k_replacer.o
+
+# target to build an object file
+storage/lru_k_replacer.cpp.o:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/storage_lib.dir/build.make src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o
+.PHONY : storage/lru_k_replacer.cpp.o
+
+storage/lru_k_replacer.i: storage/lru_k_replacer.cpp.i
+.PHONY : storage/lru_k_replacer.i
+
+# target to preprocess a source file
+storage/lru_k_replacer.cpp.i:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/storage_lib.dir/build.make src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.i
+.PHONY : storage/lru_k_replacer.cpp.i
+
+storage/lru_k_replacer.s: storage/lru_k_replacer.cpp.s
+.PHONY : storage/lru_k_replacer.s
+
+# target to generate assembly for a file
+storage/lru_k_replacer.cpp.s:
+	cd /home/circut/mini-query-engine/build && $(MAKE) $(MAKESILENT) -f src/CMakeFiles/storage_lib.dir/build.make src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.s
+.PHONY : storage/lru_k_replacer.cpp.s
 
 storage/page.o: storage/page.cpp.o
 .PHONY : storage/page.o
@@ -187,9 +259,18 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... storage_lib"
+	@echo "... storage/buffer_pool_manager.o"
+	@echo "... storage/buffer_pool_manager.i"
+	@echo "... storage/buffer_pool_manager.s"
 	@echo "... storage/disk_manager.o"
 	@echo "... storage/disk_manager.i"
 	@echo "... storage/disk_manager.s"
+	@echo "... storage/heap_file.o"
+	@echo "... storage/heap_file.i"
+	@echo "... storage/heap_file.s"
+	@echo "... storage/lru_k_replacer.o"
+	@echo "... storage/lru_k_replacer.i"
+	@echo "... storage/lru_k_replacer.s"
 	@echo "... storage/page.o"
 	@echo "... storage/page.i"
 	@echo "... storage/page.s"

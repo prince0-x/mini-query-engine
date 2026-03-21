@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -O0 -Wall -Wextra -fsanitize=address,undefined -Wl,--dependency-file=CMakeFiles/test_buffer_pool_manager.dir/link.d CMakeFiles/test_buffer_pool_manager.dir/test_buffer_pool_manager.cpp.o -o test_buffer_pool_manager  ../src/libstorage_lib.a

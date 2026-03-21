@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -O0 -Wall -Wextra -fsanitize=address,undefined -Wl,--dependency-file=CMakeFiles/test_heap_file.dir/link.d CMakeFiles/test_heap_file.dir/test_heap_file.cpp.o -o test_heap_file  ../src/libstorage_lib.a

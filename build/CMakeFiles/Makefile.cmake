@@ -58,4 +58,6 @@ set(CMAKE_DEPEND_INFO_FILES
   "src/CMakeFiles/storage_lib.dir/DependInfo.cmake"
   "tests/CMakeFiles/test_disk_manager.dir/DependInfo.cmake"
   "tests/CMakeFiles/test_page.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_buffer_pool_manager.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_heap_file.dir/DependInfo.cmake"
   )

@@ -5,5 +5,7 @@
 /home/circut/mini-query-engine/build/src/CMakeFiles/rebuild_cache.dir
 /home/circut/mini-query-engine/build/tests/CMakeFiles/test_disk_manager.dir
 /home/circut/mini-query-engine/build/tests/CMakeFiles/test_page.dir
+/home/circut/mini-query-engine/build/tests/CMakeFiles/test_buffer_pool_manager.dir
+/home/circut/mini-query-engine/build/tests/CMakeFiles/test_heap_file.dir
 /home/circut/mini-query-engine/build/tests/CMakeFiles/edit_cache.dir
 /home/circut/mini-query-engine/build/tests/CMakeFiles/rebuild_cache.dir

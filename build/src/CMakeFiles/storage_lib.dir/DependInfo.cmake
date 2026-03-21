@@ -8,7 +8,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/circut/mini-query-engine/src/storage/buffer_pool_manager.cpp" "src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o" "gcc" "src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o.d"
   "/home/circut/mini-query-engine/src/storage/disk_manager.cpp" "src/CMakeFiles/storage_lib.dir/storage/disk_manager.cpp.o" "gcc" "src/CMakeFiles/storage_lib.dir/storage/disk_manager.cpp.o.d"
+  "/home/circut/mini-query-engine/src/storage/heap_file.cpp" "src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o" "gcc" "src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o.d"
+  "/home/circut/mini-query-engine/src/storage/lru_k_replacer.cpp" "src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o" "gcc" "src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o.d"
   "/home/circut/mini-query-engine/src/storage/page.cpp" "src/CMakeFiles/storage_lib.dir/storage/page.cpp.o" "gcc" "src/CMakeFiles/storage_lib.dir/storage/page.cpp.o.d"
   )
 

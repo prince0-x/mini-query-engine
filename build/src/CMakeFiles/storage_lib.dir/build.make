@@ -100,19 +100,67 @@ src/CMakeFiles/storage_lib.dir/storage/page.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/storage_lib.dir/storage/page.cpp.s"
 	cd /home/circut/mini-query-engine/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/circut/mini-query-engine/src/storage/page.cpp -o CMakeFiles/storage_lib.dir/storage/page.cpp.s
 
+src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o: src/CMakeFiles/storage_lib.dir/flags.make
+src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o: /home/circut/mini-query-engine/src/storage/lru_k_replacer.cpp
+src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o: src/CMakeFiles/storage_lib.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/circut/mini-query-engine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o"
+	cd /home/circut/mini-query-engine/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o -MF CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o.d -o CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o -c /home/circut/mini-query-engine/src/storage/lru_k_replacer.cpp
+
+src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.i"
+	cd /home/circut/mini-query-engine/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/circut/mini-query-engine/src/storage/lru_k_replacer.cpp > CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.i
+
+src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.s"
+	cd /home/circut/mini-query-engine/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/circut/mini-query-engine/src/storage/lru_k_replacer.cpp -o CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.s
+
+src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o: src/CMakeFiles/storage_lib.dir/flags.make
+src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o: /home/circut/mini-query-engine/src/storage/buffer_pool_manager.cpp
+src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o: src/CMakeFiles/storage_lib.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/circut/mini-query-engine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o"
+	cd /home/circut/mini-query-engine/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o -MF CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o.d -o CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o -c /home/circut/mini-query-engine/src/storage/buffer_pool_manager.cpp
+
+src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.i"
+	cd /home/circut/mini-query-engine/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/circut/mini-query-engine/src/storage/buffer_pool_manager.cpp > CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.i
+
+src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.s"
+	cd /home/circut/mini-query-engine/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/circut/mini-query-engine/src/storage/buffer_pool_manager.cpp -o CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.s
+
+src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o: src/CMakeFiles/storage_lib.dir/flags.make
+src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o: /home/circut/mini-query-engine/src/storage/heap_file.cpp
+src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o: src/CMakeFiles/storage_lib.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/circut/mini-query-engine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o"
+	cd /home/circut/mini-query-engine/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o -MF CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o.d -o CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o -c /home/circut/mini-query-engine/src/storage/heap_file.cpp
+
+src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/storage_lib.dir/storage/heap_file.cpp.i"
+	cd /home/circut/mini-query-engine/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/circut/mini-query-engine/src/storage/heap_file.cpp > CMakeFiles/storage_lib.dir/storage/heap_file.cpp.i
+
+src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/storage_lib.dir/storage/heap_file.cpp.s"
+	cd /home/circut/mini-query-engine/build/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/circut/mini-query-engine/src/storage/heap_file.cpp -o CMakeFiles/storage_lib.dir/storage/heap_file.cpp.s
+
 # Object files for target storage_lib
 storage_lib_OBJECTS = \
 "CMakeFiles/storage_lib.dir/storage/disk_manager.cpp.o" \
-"CMakeFiles/storage_lib.dir/storage/page.cpp.o"
+"CMakeFiles/storage_lib.dir/storage/page.cpp.o" \
+"CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o" \
+"CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o" \
+"CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o"
 
 # External object files for target storage_lib
 storage_lib_EXTERNAL_OBJECTS =
 
 src/libstorage_lib.a: src/CMakeFiles/storage_lib.dir/storage/disk_manager.cpp.o
 src/libstorage_lib.a: src/CMakeFiles/storage_lib.dir/storage/page.cpp.o
+src/libstorage_lib.a: src/CMakeFiles/storage_lib.dir/storage/lru_k_replacer.cpp.o
+src/libstorage_lib.a: src/CMakeFiles/storage_lib.dir/storage/buffer_pool_manager.cpp.o
+src/libstorage_lib.a: src/CMakeFiles/storage_lib.dir/storage/heap_file.cpp.o
 src/libstorage_lib.a: src/CMakeFiles/storage_lib.dir/build.make
 src/libstorage_lib.a: src/CMakeFiles/storage_lib.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/circut/mini-query-engine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX static library libstorage_lib.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/circut/mini-query-engine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX static library libstorage_lib.a"
 	cd /home/circut/mini-query-engine/build/src && $(CMAKE_COMMAND) -P CMakeFiles/storage_lib.dir/cmake_clean_target.cmake
 	cd /home/circut/mini-query-engine/build/src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/storage_lib.dir/link.txt --verbose=$(VERBOSE)
 

@@ -155,6 +155,32 @@ test_page/fast:
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_page.dir/build.make tests/CMakeFiles/test_page.dir/build
 .PHONY : test_page/fast
 
+#=============================================================================
+# Target rules for targets named test_buffer_pool_manager
+
+# Build rule for target.
+test_buffer_pool_manager: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_buffer_pool_manager
+.PHONY : test_buffer_pool_manager
+
+# fast build rule for target.
+test_buffer_pool_manager/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_buffer_pool_manager.dir/build.make tests/CMakeFiles/test_buffer_pool_manager.dir/build
+.PHONY : test_buffer_pool_manager/fast
+
+#=============================================================================
+# Target rules for targets named test_heap_file
+
+# Build rule for target.
+test_heap_file: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_heap_file
+.PHONY : test_heap_file
+
+# fast build rule for target.
+test_heap_file/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_heap_file.dir/build.make tests/CMakeFiles/test_heap_file.dir/build
+.PHONY : test_heap_file/fast
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -164,7 +190,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... storage_lib"
+	@echo "... test_buffer_pool_manager"
 	@echo "... test_disk_manager"
+	@echo "... test_heap_file"
 	@echo "... test_page"
 .PHONY : help
 
